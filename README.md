@@ -42,8 +42,9 @@ Make sure to check the relevant section in the `.gitattributes` file to ensure a
 ## Reporting Issues:
 Please refer to the [issues](https://github.com/mohamedshahilshajahan/Calculator/issues) section for any updates or additional information on known issues. Feel free to report any new issues you encounter.
 
-## License:
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+## 📜 License
+
+This project is licensed under **CC BY-NC 4.0** — see the [LICENSE](LICENSE) file for details.
 <h2></h2>
 <br>
 <h2>About me:</h2> <h1 align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Dubai&size=22&pause=1000&color=00F7D3&background=FFFFFF00&center=true&vCenter=true&width=435&lines=Hi%2C+I+am+Shahil+Shajahan" alt="Typing SVG" /></a></h1>
